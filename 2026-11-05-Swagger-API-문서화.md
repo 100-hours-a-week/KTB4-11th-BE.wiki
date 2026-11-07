@@ -1,3 +1,5 @@
+> **11월 7일 후속 기록:** 운영 문서 주소는 `/api/swagger-ui.html`로 변경됐습니다. 아래 내용은 최초 도입 당시 기록이며, 이후 배포 오류와 해결은 [Swagger 공개 접속과 운영 배포 트러블슈팅](https://github.com/100-hours-a-week/KTB4-11th-BE/wiki/2026-11-07-Swagger-%EC%9A%B4%EC%98%81-%EB%B0%B0%ED%8F%AC-%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85)을 확인하세요.
+
 [← 2026.11.05 (목)](https://github.com/100-hours-a-week/KTB4-11th-BE/wiki/2026.11.05-(%EB%AA%A9))
 
 ## 한눈에 이해하기
