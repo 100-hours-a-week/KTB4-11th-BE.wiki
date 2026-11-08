@@ -6,6 +6,7 @@
 
 - [2026.11.07 (토)](https://github.com/100-hours-a-week/KTB4-11th-BE/wiki/2026.11.07-(%ED%86%A0))
   - [Swagger 공개 접속과 운영 배포 트러블슈팅](https://github.com/100-hours-a-week/KTB4-11th-BE/wiki/2026-11-07-Swagger-%EC%9A%B4%EC%98%81-%EB%B0%B0%ED%8F%AC-%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85)
+  - [Redis IAM 중복 재인증 오류 트러블슈팅](https://github.com/100-hours-a-week/KTB4-11th-BE/wiki/2026-11-07-Redis-IAM-%EC%9E%AC%EC%9D%B8%EC%A6%9D-%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85)
 
 - [2026.11.06 (금)](https://github.com/100-hours-a-week/KTB4-11th-BE/wiki/2026.11.06-(%EA%B8%88))
   - [AI 간 대결 운용 확장](https://github.com/100-hours-a-week/KTB4-11th-BE/wiki/2026%E2%80%9011%E2%80%9006%E2%80%90AI%E2%80%90%EB%8C%80%EA%B2%B0%E2%80%90%EC%9A%B4%EC%9A%A9%E2%80%90%ED%99%95%EC%9E%A5)
