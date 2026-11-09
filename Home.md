@@ -5,6 +5,7 @@
 ### 날짜별 기록
 
 - [2026.11.09 (월)](https://github.com/100-hours-a-week/KTB4-11th-BE/wiki/2026.11.09-(%EC%9B%94))
+  - [프로필 수정 API와 S3 인프라 규격 반영](https://github.com/100-hours-a-week/KTB4-11th-BE/wiki/2026-11-09-프로필-수정-S3-인프라-규격-반영)
 
 - [2026.11.08 (일)](https://github.com/100-hours-a-week/KTB4-11th-BE/wiki/2026.11.08-(%EC%9D%BC))
   - [AI 대결 전략을 AI 서버로 보내는 SQS 연결](https://github.com/100-hours-a-week/KTB4-11th-BE/wiki/2026-11-08-AI-%EB%8C%80%EA%B2%B0-%EC%A0%84%EB%9E%B5-SQS-%EC%A0%84%EC%86%A1)
