@@ -4,6 +4,7 @@
 - [2026.11.09 (월)](https://github.com/100-hours-a-week/KTB4-11th-BE/wiki/2026.11.09-(%EC%9B%94))
   - [프로필 수정 API와 S3 인프라 규격 반영](https://github.com/100-hours-a-week/KTB4-11th-BE/wiki/2026-11-09-프로필-수정-S3-인프라-규격-반영)
   - [AI 전략과 계좌의 사용자·참가자 식별 정보 연결](https://github.com/100-hours-a-week/KTB4-11th-BE/wiki/2026-11-09-AI-%EC%A0%84%EB%9E%B5-%EA%B3%84%EC%A2%8C-%EC%B0%B8%EA%B0%80%EC%9E%90-%EC%8B%9D%EB%B3%84)
+  - [로깅 최신화와 신규 파일 연결 관계 점검](https://github.com/100-hours-a-week/KTB4-11th-BE/wiki/2026-11-09-%EB%A1%9C%EA%B9%85-%EC%B5%9C%EC%8B%A0%ED%99%94%EC%99%80-%EC%8B%A0%EA%B7%9C-%ED%8C%8C%EC%9D%BC-%EC%A0%90%EA%B2%80)
 - [2026.11.08 (일)](https://github.com/100-hours-a-week/KTB4-11th-BE/wiki/2026.11.08-(%EC%9D%BC))
   - [AI 대결 전략을 AI 서버로 보내는 SQS 연결](https://github.com/100-hours-a-week/KTB4-11th-BE/wiki/2026-11-08-AI-%EB%8C%80%EA%B2%B0-%EC%A0%84%EB%9E%B5-SQS-%EC%A0%84%EC%86%A1)
   - [AI 참가자별 대결 리포트 생성 요청·저장·조회 확장](https://github.com/100-hours-a-week/KTB4-11th-BE/wiki/2026-11-08-AI-%EC%B0%B8%EA%B0%80%EC%9E%90%EB%B3%84-%EB%8C%80%EA%B2%B0-%EB%A6%AC%ED%8F%AC%ED%8A%B8-%ED%99%95%EC%9E%A5)
