@@ -1,6 +1,8 @@
 ## BE 작업 기록
 
 - [홈](https://github.com/100-hours-a-week/KTB4-11th-BE/wiki)
+- [2026.11.10 (화)](https://github.com/100-hours-a-week/KTB4-11th-BE/wiki/2026.11.10-%28%ED%99%94%29)
+  - [AI 간 대결 자동 시작을 SENT 기준으로 전환](https://github.com/100-hours-a-week/KTB4-11th-BE/wiki/2026-11-10-AI-%EB%8C%80%EA%B2%B0-%EC%9E%90%EB%8F%99-%EC%8B%9C%EC%9E%91-SENT-%EC%A0%84%ED%99%98)
 - [2026.11.09 (월)](https://github.com/100-hours-a-week/KTB4-11th-BE/wiki/2026.11.09-(%EC%9B%94))
   - [시세 체결 판단을 Redis 수신 시각 기준으로 전환](https://github.com/100-hours-a-week/KTB4-11th-BE/wiki/2026-11-09-%EC%8B%9C%EC%84%B8-%EC%B2%B4%EA%B2%B0-Redis-%EC%88%98%EC%8B%A0-%EC%8B%9C%EA%B0%81-%EA%B8%B0%EC%A4%80-%EC%A0%84%ED%99%98)
   - [프로필 수정 API와 S3 인프라 규격 반영](https://github.com/100-hours-a-week/KTB4-11th-BE/wiki/2026-11-09-프로필-수정-S3-인프라-규격-반영)
