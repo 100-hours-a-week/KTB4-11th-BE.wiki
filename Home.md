@@ -5,6 +5,7 @@
 ### 날짜별 기록
 
 - [2026.11.09 (월)](https://github.com/100-hours-a-week/KTB4-11th-BE/wiki/2026.11.09-(%EC%9B%94))
+  - [시세 체결 판단을 Redis 수신 시각 기준으로 전환](https://github.com/100-hours-a-week/KTB4-11th-BE/wiki/2026-11-09-%EC%8B%9C%EC%84%B8-%EC%B2%B4%EA%B2%B0-Redis-%EC%88%98%EC%8B%A0-%EC%8B%9C%EA%B0%81-%EA%B8%B0%EC%A4%80-%EC%A0%84%ED%99%98)
   - [프로필 수정 API와 S3 인프라 규격 반영](https://github.com/100-hours-a-week/KTB4-11th-BE/wiki/2026-11-09-프로필-수정-S3-인프라-규격-반영)
   - [AI 전략과 계좌의 사용자·참가자 식별 정보 연결](https://github.com/100-hours-a-week/KTB4-11th-BE/wiki/2026-11-09-AI-%EC%A0%84%EB%9E%B5-%EA%B3%84%EC%A2%8C-%EC%B0%B8%EA%B0%80%EC%9E%90-%EC%8B%9D%EB%B3%84)
 
