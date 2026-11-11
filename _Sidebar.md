@@ -1,6 +1,9 @@
 ## BE 작업 기록
 
 - [홈](https://github.com/100-hours-a-week/KTB4-11th-BE/wiki)
+- [2026.11.11 (수)](https://github.com/100-hours-a-week/KTB4-11th-BE/wiki/2026.11.11-%28%EC%88%98%29)
+  - [장중 AI 간 대결 즉시 전송·시작](https://github.com/100-hours-a-week/KTB4-11th-BE/wiki/2026-11-11-%EC%9E%A5%EC%A4%91-AI-%EB%8C%80%EA%B2%B0-%EC%A6%89%EC%8B%9C-%EC%A0%84%EC%86%A1-%EC%8B%9C%EC%9E%91)
+
 - [2026.11.10 (화)](https://github.com/100-hours-a-week/KTB4-11th-BE/wiki/2026.11.10-%28%ED%99%94%29)
   - [AI 간 대결 진행 중 매매 내역 공개](2026-11-10-AI-대결-매매-내역-공개)
   - [AI 간 대결 자동 시작을 SENT 기준으로 전환](https://github.com/100-hours-a-week/KTB4-11th-BE/wiki/2026-11-10-AI-%EB%8C%80%EA%B2%B0-%EC%9E%90%EB%8F%99-%EC%8B%9C%EC%9E%91-SENT-%EC%A0%84%ED%99%98)
