@@ -5,6 +5,7 @@
 ### 날짜별 기록
 
 - [2026.11.11 (수)](https://github.com/100-hours-a-week/KTB4-11th-BE/wiki/2026.11.11-%28%EC%88%98%29)
+  - [시장가 만료 호가 Valkey 재조회 트러블슈팅](https://github.com/100-hours-a-week/KTB4-11th-BE/wiki/2026-11-11-%EC%8B%9C%EC%9E%A5%EA%B0%80-%EB%A7%8C%EB%A3%8C-%ED%98%B8%EA%B0%80-Valkey-%EC%9E%AC%EC%A1%B0%ED%9A%8C-%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85)
   - [장중 AI 간 대결 즉시 전송·시작](https://github.com/100-hours-a-week/KTB4-11th-BE/wiki/2026-11-11-%EC%9E%A5%EC%A4%91-AI-%EB%8C%80%EA%B2%B0-%EC%A6%89%EC%8B%9C-%EC%A0%84%EC%86%A1-%EC%8B%9C%EC%9E%91)
 
 - [2026.11.10 (화)](https://github.com/100-hours-a-week/KTB4-11th-BE/wiki/2026.11.10-%28%ED%99%94%29)
